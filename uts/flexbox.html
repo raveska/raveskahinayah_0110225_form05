@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Peserta Seminar</title>
+    <link rel="stylesheet" href="assets2/style.css"
+</head>
+<body>
+
+    <div class="container">
+        <header class="header-nav">
+            <a href="#">Home</a> |
+            <a href="#">Jadwal</a> |
+            <a href="#">Detail Jod</a>
+          
+        </header>
+
+        <div class="seminar-info">
+            <p>Mahasiswa Seminar : Diego Armando (0102002)</p>
+            <p>Judul : Rancang Bangun Aplikasi Seminar Tugas Akhir Berbasis Web Menggunakan MVC Framework</p>
+            <p>Waktu : Senin, 4 Januari 2021, 10:00**</p>
+        </div>
+
+        <hr>
+
+        <div class="form-container">
+            <h3>— Form Peserta Seminar</h3>
+            <form action="#" method="POST" class="seminar-form">
+                
+                <div class="form-group">
+                    <label for="nim">NIM :</label>
+                    <input type="text" id="nim" name="nim">
+                </div>
+                
+                <div class="form-group">
+                    <label for="nama">Nama :</label>
+                    <input type="text" id="nama" name="nama">
+                </div>
+                
+                <div class="form-group">
+                    <label for="prodi">Prodi :</label>
+                    <select id="prodi" name="prodi">
+                        <option value="si">Sistem Informasi</option>
+                        <option value="ti">Teknik Informatika</option>
+                        </select>
+                </div>
+                
+                <div class="form-group program-options">
+                    <label>Program :</label>
+                    <input type="radio" id="d3" name="program" value="d3">
+                    <label for="d3">D3</label>
+                    <input type="radio" id="s1-reguler" name="program" value="s1-reguler" checked>
+                    <label for="s1-reguler">S1 Reguler</label>
+                    <input type="radio" id="s1-fasttrack" name="program" value="s1-fasttrack">
+                    <label for="s1-fasttrack">S1 Fast Track</label>
+                    <input type="radio" id="s2" name="program" value="s2">
+                    <label for="s2">S2</label>
+                </div>
+
+                <button type="submit" class="btn-daftar">Daftar</button>
+            </form>
+        </div>
+        
+    </div>
+
+</body>
+</html>
